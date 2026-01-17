@@ -1,0 +1,47 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bitcoin Symbol with Trading Chart Background -->
+  <defs>
+    <linearGradient id="gridGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#00ffff;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Grid background -->
+  <rect width="200" height="200" fill="#0a0e27" />
+  <rect width="200" height="200" fill="url(#gridGradient)" />
+  
+  <!-- Candlestick chart elements -->
+  <line x1="30" y1="140" x2="30" y2="100" stroke="#00ff88" stroke-width="8" />
+  <rect x="20" y="110" width="20" height="30" fill="#ff6b35" />
+  
+  <line x1="60" y1="130" x2="60" y2="70" stroke="#00ff88" stroke-width="8" />
+  <rect x="50" y="80" width="20" height="50" fill="#00ff88" />
+  
+  <line x1="90" y1="120" x2="90" y2="90" stroke="#00ff88" stroke-width="8" />
+  <rect x="80" y="95" width="20" height="25" fill="#ff6b35" />
+  
+  <line x1="120" y1="110" x2="120" y2="60" stroke="#00ff88" stroke-width="8" />
+  <rect x="110" y="65" width="20" height="45" fill="#00ff88" />
+  
+  <line x1="150" y1="100" x2="150" y2="50" stroke="#00ff88" stroke-width="8" />
+  <rect x="140" y="55" width="20" height="45" fill="#00ff88" />
+  
+  <!-- Bitcoin Symbol (B with two lines) -->
+  <circle cx="100" cy="100" r="45" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.5" />
+  <circle cx="100" cy="100" r="35" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.3" />
+  
+  <!-- B Symbol -->
+  <text x="100" y="115" font-size="50" font-weight="bold" fill="#00ff88" text-anchor="middle" font-family="Arial">₿</text>
+  
+  <!-- BUY labels -->
+  <rect x="25" y="25" width="35" height="18" fill="#00ff88" rx="3" />
+  <text x="42" y="37" font-size="10" font-weight="bold" fill="#0a0e27" text-anchor="middle" font-family="Arial">BUY</text>
+  
+  <rect x="140" y="30" width="35" height="18" fill="#00ff88" rx="3" />
+  <text x="157" y="42" font-size="10" font-weight="bold" fill="#0a0e27" text-anchor="middle" font-family="Arial">BUY</text>
+  
+  <!-- SELL label -->
+  <rect x="150" y="155" width="35" height="18" fill="#ff6b35" rx="3" />
+  <text x="167" y="167" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle" font-family="Arial">SELL</text>
+</svg>
